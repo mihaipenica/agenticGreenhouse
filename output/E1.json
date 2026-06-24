@@ -1,0 +1,53 @@
+{
+  "id": "E1",
+  "title": "Tool-call accuracy per model (offline)",
+  "source": "/Users/mihaipenica/Data/Software Development/Node/Green-house-agentic/benchmark/summary.json",
+  "generatedAt": "2026-06-07T19:31:45.518Z",
+  "headers": [
+    "Model",
+    "Func",
+    "Args",
+    "Behaviour",
+    "NoOsc",
+    "Row score",
+    "Runs"
+  ],
+  "rows": [
+    {
+      "Model": "Qwen2.5-7B-Instruct",
+      "Func": "76.7\\% \\(\\pm\\) 42.6",
+      "Args": "85.0\\% \\(\\pm\\) 36.0",
+      "Behaviour": "76.7\\% \\(\\pm\\) 42.6",
+      "NoOsc": "86.7\\% \\(\\pm\\) 34.3",
+      "Row score": "81.3\\% \\(\\pm\\) 34.6",
+      "Runs": 60
+    },
+    {
+      "Model": "Qwen2.5-14B-Instruct",
+      "Func": "65.0\\% \\(\\pm\\) 48.1",
+      "Args": "75.0\\% \\(\\pm\\) 43.7",
+      "Behaviour": "65.0\\% \\(\\pm\\) 48.1",
+      "NoOsc": "80.0\\% \\(\\pm\\) 40.3",
+      "Row score": "71.3\\% \\(\\pm\\) 40.9",
+      "Runs": 60
+    },
+    {
+      "Model": "Llama-3.2-3B",
+      "Func": "58.3\\% \\(\\pm\\) 49.7",
+      "Args": "63.3\\% \\(\\pm\\) 48.6",
+      "Behaviour": "58.3\\% \\(\\pm\\) 49.7",
+      "NoOsc": "98.3\\% \\(\\pm\\) 12.9",
+      "Row score": "69.6\\% \\(\\pm\\) 36.9",
+      "Runs": 60
+    },
+    {
+      "Model": "Mistral-7B-Instruct-v0.2",
+      "Func": "35.0\\% \\(\\pm\\) 48.1",
+      "Args": "40.0\\% \\(\\pm\\) 49.4",
+      "Behaviour": "35.0\\% \\(\\pm\\) 48.1",
+      "NoOsc": "80.0\\% \\(\\pm\\) 40.3",
+      "Row score": "47.5\\% \\(\\pm\\) 40.6",
+      "Runs": 60
+    }
+  ]
+}

@@ -1,0 +1,5 @@
+Model,Offline unaided,Offline cycles,Online unaided,Online cycles,Δ (online − offline)
+Qwen2.5-7B-Instruct,76.7\%,60,—,0,—
+Qwen2.5-14B-Instruct,65.0\%,60,—,0,—
+Llama-3.2-3B,58.3\%,60,—,0,—
+Mistral-7B-Instruct-v0.2,35.0\%,60,—,0,—

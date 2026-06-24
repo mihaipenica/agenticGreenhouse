@@ -1,0 +1,15 @@
+\begin{table}[t]
+  \centering
+  \begin{tabular}{lrrrrr}
+    \toprule
+    \textbf{Model} & \textbf{Offline unaided} & \textbf{Offline cycles} & \textbf{Online unaided} & \textbf{Online cycles} & \textbf{Δ (online − offline)} \\
+    \midrule
+    Qwen2.5-7B-Instruct & 76.7\% & 60 & — & 0 & — \\
+    Qwen2.5-14B-Instruct & 65.0\% & 60 & — & 0 & — \\
+    Llama-3.2-3B & 58.3\% & 60 & — & 0 & — \\
+    Mistral-7B-Instruct-v0.2 & 35.0\% & 60 & — & 0 & — \\
+    \bottomrule
+  \end{tabular}
+  \caption{Unaided rate per model — offline (benchmark) vs online (last 168 h of \texttt{function\_call\_log}).}
+  \label{tab:e2-unaided}
+\end{table}

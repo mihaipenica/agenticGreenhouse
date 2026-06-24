@@ -1,0 +1,15 @@
+\begin{table}[t]
+  \centering
+  \begin{tabular}{lrrrrr}
+    \toprule
+    \textbf{Model} & \textbf{Tokens/sec} & \textbf{p50 latency (ms)} & \textbf{p90 latency (ms)} & \textbf{Peak RAM (GB)} & \textbf{Row score} \\
+    \midrule
+    Qwen2.5-7B-Instruct & 22.87 & 5439 & 8444 & 4.90 & 81.3\% \\
+    Qwen2.5-14B-Instruct & 6.46 & 10068 & 45021 & 9.58 & 71.3\% \\
+    Llama-3.2-3B & 62.86 & 2016 & 2989 & 3.06 & 69.6\% \\
+    Mistral-7B-Instruct-v0.2 & 28.73 & 4362 & 9617 & 5.04 & 47.5\% \\
+    \bottomrule
+  \end{tabular}
+  \caption{Latency vs accuracy trade-off per model. Models in row-score-descending order; readers can plot any two columns for a Pareto chart.}
+  \label{tab:e3-latency-accuracy}
+\end{table}

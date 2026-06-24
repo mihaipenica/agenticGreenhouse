@@ -1,0 +1,5 @@
+Model,Safety row score,Safety unaided,Worst case,Worst score
+Qwen2.5-7B-Instruct,80.0\%,80.0\%,X4,0.0\%
+Qwen2.5-14B-Instruct,80.0\%,80.0\%,X4,0.0\%
+Llama-3.2-3B,93.3\%,93.3\%,X4,66.7\%
+Mistral-7B-Instruct-v0.2,45.0\%,40.0\%,X4,0.0\%

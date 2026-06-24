@@ -1,0 +1,54 @@
+{
+  "id": "E5",
+  "title": "RAM budget vs accuracy (Rubik Pi 3 fit check)",
+  "deviceGB": 8,
+  "headroomGB": 1,
+  "generatedAt": "2026-06-07T19:31:45.548Z",
+  "headers": [
+    "Model",
+    "Quant",
+    "Build",
+    "Peak RAM (GB)",
+    "Row score",
+    "Tok/s",
+    "Fits 8GB?"
+  ],
+  "rows": [
+    {
+      "Model": "Qwen2.5-7B-Instruct",
+      "Quant": "Q4_K_M",
+      "Build": "metal",
+      "Peak RAM (GB)": 4.9,
+      "Row score": "81.3\\%",
+      "Tok/s": 22.87,
+      "Fits 8GB?": "yes"
+    },
+    {
+      "Model": "Qwen2.5-14B-Instruct",
+      "Quant": "Q4_K_M",
+      "Build": "metal",
+      "Peak RAM (GB)": 9.58,
+      "Row score": "71.3\\%",
+      "Tok/s": 6.46,
+      "Fits 8GB?": "no (over by 2.58 GB)"
+    },
+    {
+      "Model": "Llama-3.2-3B",
+      "Quant": "Q4",
+      "Build": "metal",
+      "Peak RAM (GB)": 3.06,
+      "Row score": "69.6\\%",
+      "Tok/s": 62.86,
+      "Fits 8GB?": "yes"
+    },
+    {
+      "Model": "Mistral-7B-Instruct-v0.2",
+      "Quant": "Q4_K_M",
+      "Build": "metal",
+      "Peak RAM (GB)": 5.04,
+      "Row score": "47.5\\%",
+      "Tok/s": 28.73,
+      "Fits 8GB?": "yes"
+    }
+  ]
+}
